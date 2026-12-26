@@ -1,0 +1,37 @@
+{
+  "technicians": [
+    {"id": "T1", "name": "Ramesh"},
+    {"id": "T2", "name": "Imran"},
+    {"id": "T3", "name": "Suresh"}
+  ],
+  "customers": [
+    {"id": "C01", "name": "Anita Rao",     "appliance": "washing machine", "slot": "09-11"},
+    {"id": "C02", "name": "Vikram Shah",   "appliance": "refrigerator",    "slot": "09-11"},
+    {"id": "C03", "name": "Meena Iyer",    "appliance": "AC",              "slot": "09-11"},
+    {"id": "C04", "name": "Arjun Verma",   "appliance": "microwave",       "slot": "11-13"},
+    {"id": "C05", "name": "Sunita Devi",   "appliance": "geyser",          "slot": "11-13"},
+    {"id": "C06", "name": "Farhan Ali",    "appliance": "AC",              "slot": "11-13"},
+    {"id": "C07", "name": "Kavya Nair",    "appliance": "refrigerator",    "slot": "14-16"},
+    {"id": "C08", "name": "Rohit Gupta",   "appliance": "washing machine", "slot": "14-16"},
+    {"id": "C09", "name": "Deepa Menon",   "appliance": "microwave",       "slot": "16-18"},
+    {"id": "C10", "name": "Sanjay Kumar",  "appliance": "AC",              "slot": "16-18"}
+  ],
+  "waiting_list": [
+    {"id": "W1", "name": "Pooja Singh",  "appliance": "AC",              "slot": "16-18"},
+    {"id": "W2", "name": "Nitin Joshi",  "appliance": "refrigerator",    "slot": "11-13"},
+    {"id": "W3", "name": "Lakshmi P",    "appliance": "washing machine", "slot": "09-11"},
+    {"id": "W4", "name": "Harish Babu",  "appliance": "geyser",          "slot": "14-16"}
+  ],
+  "call_script": {
+    "C01": {"keys": ["1"], "replies": ["The drum is not spinning. Near Hanuman temple. Between 9 and 11 is fine."]},
+    "C02": {"keys": ["2"], "replies": []},
+    "C03": {"keys": ["3"], "replies": ["AC ठंडा नहीं कर रहा। SBI बैंक के पास। दोपहर 2 से 4 बजे के बीच आइए।"]},
+    "C04": {"keys": ["7", "1"], "replies": ["Microwave is not heating. Opposite City Mall. 11 to 1. Do you give any warranty?"]},
+    "C05": {"keys": [null, null], "replies": []},
+    "C06": {"keys": ["1"], "replies": ["There is a burning smell coming from the AC. Behind the post office. 11 to 1."]},
+    "C07": {"keys": ["1"], "replies": ["Actually, I will not be home tomorrow."]},
+    "C08": {"keys": ["1"], "replies": ["Washing machine is leaking. Near bus stand. Come sometime after lunch, maybe."]},
+    "C09": {"keys": ["9", "8"], "replies": []},
+    "C10": {"keys": ["1"], "replies": ["Do not call me again."]}
+  }
+}

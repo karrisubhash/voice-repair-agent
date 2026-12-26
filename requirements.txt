@@ -1,0 +1,10 @@
+langgraph
+langchain-core
+langchain-groq
+langsmith
+rank_bm25
+psycopg[binary]
+pymongo
+python-dotenv
+pydantic
+pytest
